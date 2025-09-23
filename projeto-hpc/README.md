@@ -9,4 +9,4 @@ cd C:\TrabalhoSist\projeto-hpc
 .\scripts\build.ps1
 
 # Executar testes locais
-.\scripts\run_local.ps1
+python src/serial_pipeline.py
